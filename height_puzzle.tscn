@@ -1,0 +1,90 @@
+[gd_scene format=3 uid="uid://dx1f7j3nk246m"]
+
+[ext_resource type="Script" uid="uid://dqrtjr0trl5p3" path="res://height_puzzle.gd" id="1_4e4mq"]
+[ext_resource type="Texture2D" uid="uid://cyovddc7uvfxx" path="res://submit_button.png" id="2_1yvlp"]
+
+[node name="HeightPuzzle" type="Control" unique_id=500579998]
+custom_minimum_size = Vector2(760, 340)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_4e4mq")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1648656522]
+custom_minimum_size = Vector2(720, 360)
+layout_mode = 0
+offset_left = 10.0
+offset_top = 40.0
+offset_right = 1196.0
+offset_bottom = 658.0
+color = Color(0, 0, 0, 1)
+
+[node name="BarsRow" type="HBoxContainer" parent="ColorRect" unique_id=207670859]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -20.0
+offset_top = -40.0
+offset_right = 20.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="YellowColumn" type="Control" parent="ColorRect/BarsRow" unique_id=666374929]
+custom_minimum_size = Vector2(90, 360)
+layout_mode = 2
+size_flags_horizontal = 8
+
+[node name="Bar" type="ColorRect" parent="ColorRect/BarsRow/YellowColumn" unique_id=1447380139]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(1, 1, 0, 1)
+
+[node name="BlueColumn" type="Control" parent="ColorRect/BarsRow" unique_id=124273753]
+custom_minimum_size = Vector2(90, 360)
+layout_mode = 2
+
+[node name="Bar" type="ColorRect" parent="ColorRect/BarsRow/BlueColumn" unique_id=281476038]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(0, 0, 1, 1)
+
+[node name="GreenColumn" type="Control" parent="ColorRect/BarsRow" unique_id=506158789]
+custom_minimum_size = Vector2(90, 360)
+layout_mode = 2
+
+[node name="Bar" type="ColorRect" parent="ColorRect/BarsRow/GreenColumn" unique_id=1982918164]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(0, 1, 0, 1)
+
+[node name="PinkColumn" type="Control" parent="ColorRect/BarsRow" unique_id=1640589211]
+custom_minimum_size = Vector2(90, 360)
+layout_mode = 2
+
+[node name="Bar" type="ColorRect" parent="ColorRect/BarsRow/PinkColumn" unique_id=1504942219]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+mouse_filter = 2
+color = Color(1, 0.10980392, 0, 1)
+
+[node name="SubmitButton" type="TextureButton" parent="." unique_id=596422909]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 14.672001
+anchor_bottom = 9.494
+offset_left = 980.0
+offset_top = 407.0
+offset_right = 467.12
+offset_bottom = 115.23999
+texture_normal = ExtResource("2_1yvlp")
